@@ -50,7 +50,7 @@ const config: HardhatUserConfig = {
       },
     },
     mainnet: {
-      url: `https://cloudflare-eth.com`,
+      url: `https://www.cloudflare.com/web3/`,
       accounts: [deployerPrivateKey],
     },
     sepolia: {
